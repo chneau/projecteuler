@@ -1,7 +1,15 @@
 # projecteuler
 
-projecteuler
+Project Euler solutions in Go, organised by problem.
 
-## solutions with explanation
+## Run
 
-https://www.mathblog.dk/project-euler-solutions/
+```bash
+make run
+```
+
+Builds and executes the binary. Problems live in `problems/` and their solutions in `solutions/`.
+
+## License
+
+MIT
